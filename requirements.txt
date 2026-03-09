@@ -1,0 +1,9 @@
+pdfplumber
+pymupdf
+python-docx
+paddleocr
+paddlepaddle
+pillow
+pdf2image
+opencv-python
+numpy
